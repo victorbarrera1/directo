@@ -1,0 +1,34 @@
+{
+  "name": "directo",
+  "version": "0.0.0",
+  "description": "Convierte un pedido vago en uno que Claude Code, Codex u OpenCode entienden a la primera.",
+  "type": "module",
+  "bin": {
+    "directo": "bin/directo.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "python3 scripts/demo_gif.py"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "prompts",
+    "claude-code",
+    "codex",
+    "opencode",
+    "principiantes",
+    "espanol"
+  ],
+  "author": "Victor Barrera",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/victorbarrera1/directo.git"
+  }
+}
