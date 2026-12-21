@@ -4,6 +4,8 @@ Todos los cambios importantes de este proyecto se anotan aquí. El formato sigue
 
 ## [Sin publicar]
 
+## [0.1.0] - 2026-12-21
+
 ### Agregado
 
 - Revisión de pedidos con 7 preguntas que un agente de código se haría, puntaje de claridad de 0 a 100 y explicación de cada faltante.
@@ -11,3 +13,6 @@ Todos los cambios importantes de este proyecto se anotan aquí. El formato sigue
 - Modo guiado que pregunta lo que falta y arma el pedido final, listo para copiar o guardar con `--guardar`.
 - `directo revisar --json` para usarlo desde otras herramientas.
 - 10 ejemplos de antes y después, revisados por las pruebas.
+
+[Sin publicar]: https://github.com/victorbarrera1/directo/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/victorbarrera1/directo/releases/tag/v0.1.0
