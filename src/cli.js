@@ -4,7 +4,7 @@ import { armarPedido } from './armar.js';
 import { EJEMPLOS } from './ejemplos.js';
 import { c, escribir, preguntar } from './terminal.js';
 
-export const VERSION = '0.1.0';
+export const VERSION = '0.1.1';
 
 const AYUDA = `directo: convierte un pedido vago en uno que un agente de código entiende a la primera.
 
