@@ -1,6 +1,6 @@
 {
   "name": "directo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Convierte un pedido vago en uno que Claude Code, Codex u OpenCode entienden a la primera.",
   "type": "module",
   "bin": {
