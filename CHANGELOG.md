@@ -4,6 +4,12 @@ Todos los cambios importantes de este proyecto se anotan aquí. El formato sigue
 
 ## [Sin publicar]
 
+## [0.1.1] - 2026-12-22
+
+### Corregido
+
+- Al cortar la salida (por ejemplo con `| head`) ya no aparece un error EPIPE.
+
 ## [0.1.0] - 2026-12-21
 
 ### Agregado
@@ -14,5 +20,6 @@ Todos los cambios importantes de este proyecto se anotan aquí. El formato sigue
 - `directo revisar --json` para usarlo desde otras herramientas.
 - 10 ejemplos de antes y después, revisados por las pruebas.
 
-[Sin publicar]: https://github.com/victorbarrera1/directo/compare/v0.1.0...HEAD
+[Sin publicar]: https://github.com/victorbarrera1/directo/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/victorbarrera1/directo/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/victorbarrera1/directo/releases/tag/v0.1.0
